@@ -1,5 +1,4 @@
 #!/bin/sh
-set -e
 
 if [ -n "$MYSQLHOST" ] || [ -n "$DB_HOST" ]; then
   DB_HOST="${MYSQLHOST:-${DB_HOST:-mysql}}"
