@@ -1,0 +1,50 @@
+PHOTO CREDITS - all photos from Wikimedia Commons, resized to 1600px wide.
+Licences require attribution; keep this file with the site.
+
+images/cars/ALX-1001.jpg  Toyota Yaris
+  File:2020 Toyota Yaris Design HEV CVT 1.5 Front.jpg - by Vauxford - CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:2020_Toyota_Yaris_Design_HEV_CVT_1.5_Front.jpg
+
+images/cars/ALX-1002.jpg  Hyundai Elantra
+  File:2023 Hyundai Elantra Limited in Silver, front left, 04-04-2026.jpg - by Cutlass - CC0
+  https://commons.wikimedia.org/wiki/File:2023_Hyundai_Elantra_Limited_in_Silver,_front_left,_04-04-2026.jpg
+
+images/cars/ALX-1003.jpg  Kia Sportage
+  File:2025 Kia Sportage S front only.jpg - by LuvsMG481 - CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:2025_Kia_Sportage_S_front_only.jpg
+
+images/cars/ALX-1004.jpg  Renault Logan
+  File:2020 Renault Logan Intens (Colombia) front view 01.png - by Autosdeprimera - CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:2020_Renault_Logan_Intens_(Colombia)_front_view_01.png
+
+images/cars/CAI-2001.jpg  Nissan Sunny
+  File:Nissan Sunny 2019.jpg - by Mohammed Hamad - CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Nissan_Sunny_2019.jpg
+
+images/cars/CAI-2002.jpg  Mercedes E200 (also auth-login.jpg)
+  File:Mercedes-Benz W214 1X7A1841.jpg - by Alexander-93 - CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1841.jpg
+
+images/cars/CAI-2003.jpg  Toyota Hiace
+  File:2020 Toyota HiAce (front).jpg - by User3204 - CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:2020_Toyota_HiAce_(front).jpg
+
+images/cars/CAI-2004.jpg  Honda Civic
+  File:2022 Honda Civic Touring in Lunar Silver Metallic, Front Left, 05-10-2022.jpg - by Elise240SX - CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:2022_Honda_Civic_Touring_in_Lunar_Silver_Metallic,_Front_Left,_05-10-2022.jpg
+
+images/cars/DXB-3001.jpg  BMW X5 (also hero.jpg)
+  File:2019 BMW X5 M50d Automatic 3.0.jpg - by Vauxford - CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:2019_BMW_X5_M50d_Automatic_3.0.jpg
+
+images/cars/DXB-3002.jpg  Tesla Model 3 (also auth-register.jpg)
+  File:Tesla Model 3 (2023) Autofrühling Ulm IMG 9282.jpg - by Alexander-93 - CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_Autofr%C3%BChling_Ulm_IMG_9282.jpg
+
+images/cars/DXB-3003.jpg  Nissan Patrol
+  File:2016 Nissan Patrol (Y62) Ti-L wagon (2018-09-17) 01.jpg - by EurovisionNim - CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:2016_Nissan_Patrol_(Y62)_Ti-L_wagon_(2018-09-17)_01.jpg
+
+images/cars/DXB-3004.jpg  Chevrolet Spark
+  File:2020 Chevrolet Spark LS, front right, 09-07-2024.jpg - by MercurySable99 - CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:2020_Chevrolet_Spark_LS,_front_right,_09-07-2024.jpg
