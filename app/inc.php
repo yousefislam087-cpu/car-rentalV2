@@ -3,7 +3,12 @@
 session_start();
 function h($s){return htmlspecialchars((string)$s,ENT_QUOTES,'UTF-8');}
 try{
-  $pdo=new PDO('mysql:host=localhost;dbname=car_rental;charset=utf8mb4','root','',
+  $dbHost=getenv('MYSQLHOST') ?: (getenv('DB_HOST') ?: 'localhost');
+  $dbPort=getenv('MYSQLPORT') ?: (getenv('DB_PORT') ?: '3306');
+  $dbName=getenv('MYSQLDATABASE') ?: (getenv('DB_NAME') ?: 'car_rental');
+  $dbUser=getenv('MYSQLUSER') ?: (getenv('DB_USER') ?: 'root');
+  $dbPass=getenv('MYSQLPASSWORD') ?: (getenv('DB_PASSWORD') ?: '');
+  $pdo=new PDO("mysql:host=$dbHost;port=$dbPort;dbname=$dbName;charset=utf8mb4",$dbUser,$dbPass,
     [PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC]);
 }catch(PDOException $e){die('Database connection failed. Start MySQL in XAMPP and import database.sql. ('.h($e->getMessage()).')');}
 function q($sql,$p=[]){global $pdo;$s=$pdo->prepare($sql);$s->execute($p);return $s;}

@@ -158,6 +158,20 @@ Update the host, database name, username, or password if your MySQL installation
 - The application is intended as an educational/demo project; harden authentication, authorization, CSRF protection, file validation, and database credentials before production use.
 - Replace demo credentials and do not expose real customer or payment data.
 
+## Container Deployment
+
+The repository includes a production-ready PHP/Apache Docker image. Supply one of these database variable sets when deploying:
+
+| Variable | Description |
+|---|---|
+| `MYSQLHOST` or `DB_HOST` | MySQL host |
+| `MYSQLPORT` or `DB_PORT` | MySQL port |
+| `MYSQLDATABASE` or `DB_NAME` | Database name |
+| `MYSQLUSER` or `DB_USER` | Database user |
+| `MYSQLPASSWORD` or `DB_PASSWORD` | Database password |
+
+The container waits for MySQL and imports `database/schema.sql` on startup.
+
 ## License
 
 This project is provided for educational use. Review and replace third-party vehicle and interface images before commercial distribution.
