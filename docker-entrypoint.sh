@@ -8,19 +8,19 @@ if [ -n "$MYSQLHOST" ] || [ -n "$DB_HOST" ]; then
   DB_USER="${MYSQLUSER:-${DB_USER:-root}}"
   DB_PASSWORD="${MYSQLPASSWORD:-${DB_PASSWORD:-}}"
 
-  echo "Waiting for MySQL..."
-  i=0
-  while ! mysqladmin ping -h"$DB_HOST" -P"$DB_PORT" -u"$DB_USER" ${DB_PASSWORD:+-p"$DB_PASSWORD"} --silent; do
-    i=$((i + 1))
-    if [ "$i" -ge 60 ]; then
-      echo "MySQL did not become ready in time."
-      exit 1
-    fi
-    sleep 2
-  done
+  echo "Waiting briefly for MySQL..."
+  sleep 5
 
   echo "Initializing database..."
-  mysql -h"$DB_HOST" -P"$DB_PORT" -u"$DB_USER" ${DB_PASSWORD:+-p"$DB_PASSWORD"} < /var/www/html/database/schema.sql
+  i=0
+  while ! mysql -h"$DB_HOST" -P"$DB_PORT" -u"$DB_USER" ${DB_PASSWORD:+-p"$DB_PASSWORD"} < /var/www/html/database/schema.sql; do
+    i=$((i + 1))
+    if [ "$i" -ge 12 ]; then
+      echo "Database initialization could not complete."
+      break
+    fi
+    sleep 5
+  done
 fi
 
 exec "$@"
