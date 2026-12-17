@@ -9,7 +9,7 @@ try{
   $dbUser=getenv('MYSQLUSER') ?: (getenv('DB_USER') ?: 'root');
   $dbPass=getenv('MYSQLPASSWORD') ?: (getenv('DB_PASSWORD') ?: '');
   $pdo=new PDO("mysql:host=$dbHost;port=$dbPort;dbname=$dbName;charset=utf8mb4",$dbUser,$dbPass,
-    [PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC]);
+    [PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC,PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT=>false]);
 }catch(PDOException $e){die('Database connection failed. Start MySQL in XAMPP and import database.sql. ('.h($e->getMessage()).')');}
 function q($sql,$p=[]){global $pdo;$s=$pdo->prepare($sql);$s->execute($p);return $s;}
 function me(){return $_SESSION['user']??null;}
