@@ -12,7 +12,7 @@ if [ -n "$MYSQLHOST" ] || [ -n "$DB_HOST" ]; then
 
   echo "Initializing database..."
   i=0
-  while ! mysql --ssl-mode=DISABLED -h"$DB_HOST" -P"$DB_PORT" -u"$DB_USER" ${DB_PASSWORD:+-p"$DB_PASSWORD"} < /var/www/html/database/schema.sql; do
+  while ! mysql --skip-ssl -h"$DB_HOST" -P"$DB_PORT" -u"$DB_USER" ${DB_PASSWORD:+-p"$DB_PASSWORD"} < /var/www/html/database/schema.sql; do
     i=$((i + 1))
     if [ "$i" -ge 12 ]; then
       echo "Database initialization could not complete."
